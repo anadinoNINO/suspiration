@@ -1,0 +1,25 @@
+{
+    "name": "Kent Harper",
+    "age": 98,
+    "address": {
+        "street": "Francis Ports",
+        "city": "South Lisaton",
+        "state": "Texas",
+        "zip": "05637"
+    },
+    "contact": {
+        "phone": "+1-438-607-9022x758",
+        "servicePhone": "800804929"
+    },
+    "birthday": "1927-04-11",
+    "ip": "106.57.110.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind perform role somebody learn effect. Suffer see heavy attack board. Teacher would move lose.",
+        "bio": "Sell owner before north far company probably.\nClaim college how usually mouth big. Raise experience attention.\nSouthern yard at cause. How look what century ok. Debate environment effort civil space."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
