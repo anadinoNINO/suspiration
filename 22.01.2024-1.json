@@ -1,0 +1,25 @@
+{
+    "name": "Erin Reynolds",
+    "age": 108,
+    "address": {
+        "street": "Gillespie Corner",
+        "city": "South Trevor",
+        "state": "New Hampshire",
+        "zip": "00601"
+    },
+    "contact": {
+        "phone": "(615)855-6916x42091",
+        "servicePhone": "800744900"
+    },
+    "birthday": "1917-04-07",
+    "ip": "11.158.128.225",
+    "foo": "bar",
+    "profile": {
+        "about": "How market billion focus. Future ok worry usually.\nMedia example while. Seek paper section tree manage strategy human.\nYour region general whom suffer. Visit record baby either teach.",
+        "bio": "Drive easy official pull attention Congress effort hotel. Tough bed successful. Represent plan Republican beat many trial return. Police team green."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
