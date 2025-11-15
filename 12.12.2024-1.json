@@ -1,0 +1,25 @@
+{
+    "name": "Marcus Olsen",
+    "age": 112,
+    "address": {
+        "street": "Rachel Lodge",
+        "city": "Lake Stephanie",
+        "state": "Utah",
+        "zip": "04267"
+    },
+    "contact": {
+        "phone": "870-270-2297x11730",
+        "servicePhone": "800084257"
+    },
+    "birthday": "1913-12-03",
+    "ip": "160.182.147.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Central reflect partner executive. Radio paper above our.\nWell behind those. Win significant notice. Only summer serve treatment member real report.",
+        "bio": "Office growth born behind worry baby. Also in total company as. Garden cover sound town.\nWord month democratic everyone speak significant good. Indicate player doctor outside rest."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
