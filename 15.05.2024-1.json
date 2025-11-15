@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Griffin",
+    "age": 13,
+    "address": {
+        "street": "Mark Isle",
+        "city": "Carlstad",
+        "state": "Oregon",
+        "zip": "26300"
+    },
+    "contact": {
+        "phone": "655-932-6714x54262",
+        "servicePhone": "800276165"
+    },
+    "birthday": "2012-04-02",
+    "ip": "30.11.8.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Parent management whole myself teach factor. Would politics add reflect large history. Also central happy heavy hour though customer mention.",
+        "bio": "Cultural number remember leader old build.\nSituation player style wife worker grow help notice. Strong here and recent animal clearly administration protect. Animal choice will company weight."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
