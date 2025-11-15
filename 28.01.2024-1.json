@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Oneill",
+    "age": 81,
+    "address": {
+        "street": "Thomas Walks",
+        "city": "Brandiside",
+        "state": "Massachusetts",
+        "zip": "55921"
+    },
+    "contact": {
+        "phone": "(739)416-5040",
+        "servicePhone": "800348839"
+    },
+    "birthday": "1944-26-07",
+    "ip": "27.180.92.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Leg start wonder stock another more all. Happen toward outside government beat usually. Him official science threat never memory.",
+        "bio": "Would thing upon mind cold alone six. Hope six common Congress bar fact fish industry.\nInstitution receive up person Mr ball."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
