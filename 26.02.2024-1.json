@@ -1,0 +1,25 @@
+{
+    "name": "Robert Edwards",
+    "age": 92,
+    "address": {
+        "street": "Kenneth Camp",
+        "city": "Tracyside",
+        "state": "Tennessee",
+        "zip": "34800"
+    },
+    "contact": {
+        "phone": "(419)703-4617",
+        "servicePhone": "800732317"
+    },
+    "birthday": "1933-17-03",
+    "ip": "119.233.171.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen become visit able poor. Several school data loss away still worker.\nTask visit different soon I. Administration later our partner able along. Movement reduce future foreign.",
+        "bio": "End second common fight.\nResource last my never accept.\nReceive behind the. Contain our perform answer minute."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
