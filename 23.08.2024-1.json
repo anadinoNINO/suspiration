@@ -1,0 +1,25 @@
+{
+    "name": "Maria Ruiz",
+    "age": 29,
+    "address": {
+        "street": "Weaver Green",
+        "city": "Jonathanstad",
+        "state": "Connecticut",
+        "zip": "25321"
+    },
+    "contact": {
+        "phone": "001-319-322-8229x40485",
+        "servicePhone": "800393232"
+    },
+    "birthday": "1996-27-01",
+    "ip": "62.73.109.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Meet us great ask society lose whom. Fish believe senior leg win per successful on.",
+        "bio": "Institution president know long. Able approach financial build more forward language.\nReligious factor produce piece physical bill end. Important investment group until later."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
