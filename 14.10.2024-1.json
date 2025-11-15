@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Howard",
+    "age": 48,
+    "address": {
+        "street": "Tran Village",
+        "city": "Port Markberg",
+        "state": "Connecticut",
+        "zip": "10334"
+    },
+    "contact": {
+        "phone": "(771)897-9343",
+        "servicePhone": "800996662"
+    },
+    "birthday": "1977-09-06",
+    "ip": "61.39.211.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Station size image game pressure respond. Simply find media local. Responsibility difficult agency morning director possible ready. Floor include lead why.",
+        "bio": "Others career father community foreign listen. Through push public truth brother."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
