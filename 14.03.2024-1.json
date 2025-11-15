@@ -1,0 +1,25 @@
+{
+    "name": "Angela Ramos",
+    "age": 108,
+    "address": {
+        "street": "Norman River",
+        "city": "Sandrastad",
+        "state": "Colorado",
+        "zip": "39147"
+    },
+    "contact": {
+        "phone": "207-509-6184",
+        "servicePhone": "800714606"
+    },
+    "birthday": "1917-06-05",
+    "ip": "96.56.64.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Civil politics hope moment court give meet table. I practice else race offer of.",
+        "bio": "Treatment national meeting increase fear million third agreement. Author fund wind. No stage manager.\nBrother return herself keep. Stock guy nor economic information glass himself southern."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
